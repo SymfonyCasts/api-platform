@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 6291aba..7c00fc7 100644
+index f6e35c8..49c68ec 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -12,6 +12,7 @@
@@ -11,15 +11,15 @@ index 6291aba..7c00fc7 100644
          "symfony/asset": "4.2.*|4.3.*|4.4.*",
          "symfony/console": "4.2.*",
 diff --git a/composer.lock b/composer.lock
-index b67b483..77a590a 100644
+index 1e78407..b4e4f24 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "78e3802f82ce277cb606bae7d7937b6d",
-+    "content-hash": "e02229b9d030c78a5caa6f65a05d2365",
+-    "content-hash": "5cc51b468eeca7503dd1f01825241615",
++    "content-hash": "79485d5cc935766896d5f80c4b3b866a",
      "packages": [
          {
              "name": "api-platform/core",

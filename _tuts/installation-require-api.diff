@@ -18,7 +18,7 @@ index 6053225..62b8545 100644
 +DATABASE_URL=mysql://db_user:db_password@127.0.0.1:3306/db_name
 +###< doctrine/doctrine-bundle ###
 diff --git a/composer.json b/composer.json
-index 46fe1e5..d3538b3 100644
+index 627051b..8ce75c0 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -5,11 +5,22 @@
@@ -45,15 +45,15 @@ index 46fe1e5..d3538b3 100644
      },
      "config": {
 diff --git a/composer.lock b/composer.lock
-index 4af7f5a..d299e1e 100644
+index f8cb397..863e5a3 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,147 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "07b517d9c3f29b528d2650ec29f87336",
-+    "content-hash": "c24aba0dae25a07fac5678994ccabd95",
+-    "content-hash": "c6d65d9300c826860ce528199213e46f",
++    "content-hash": "3c7e68b869c613da9d8007e5c991257b",
      "packages": [
 +        {
 +            "name": "api-platform/core",

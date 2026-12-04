@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 6a17b76..ec7c92b 100644
+index c343f0a..2dc5bb3 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -37,7 +37,8 @@
@@ -13,15 +13,15 @@ index 6a17b76..ec7c92b 100644
      "config": {
          "preferred-install": {
 diff --git a/composer.lock b/composer.lock
-index 198e465..c6a4141 100644
+index c43fdb4..935598c 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "e898833986f4ce9b420cebf7ddea08bb",
-+    "content-hash": "6f9bcdf00e145e9a6afb97cfd2c38fea",
+-    "content-hash": "c317b9c9da1e2d7ebc095c3ae163cb5b",
++    "content-hash": "224fa8ed88957cd8d2f3d78d418494bb",
      "packages": [
          {
              "name": "api-platform/core",
@@ -102,7 +102,7 @@ index 198e465..c6a4141 100644
      ],
      "aliases": [],
 diff --git a/config/bundles.php b/config/bundles.php
-index 1cbd4d8..d271f9f6 100644
+index 1cbd4d8..d271f9f 100644
 --- a/config/bundles.php
 +++ b/config/bundles.php
 @@ -16,4 +16,5 @@ return [

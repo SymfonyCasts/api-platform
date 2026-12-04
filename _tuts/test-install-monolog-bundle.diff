@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index d931834..e7e5ac4 100644
+index 10a6c00..3796178 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -21,6 +21,7 @@
@@ -11,15 +11,15 @@ index d931834..e7e5ac4 100644
          "symfony/twig-bundle": "4.3.*",
          "symfony/validator": "4.3.*",
 diff --git a/composer.lock b/composer.lock
-index 52c789c..1cb393b 100644
+index 0cb1146..006e73d 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "bceaf9428c742abfc5ca0c39f9bb32c3",
-+    "content-hash": "532400e8997a233f193db68d32b016bb",
+-    "content-hash": "4e0be545b246ac8f553e812963795543",
++    "content-hash": "e3aee51aaf7a626c77e2e1490f6fbfd4",
      "packages": [
          {
              "name": "api-platform/core",

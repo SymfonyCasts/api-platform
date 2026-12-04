@@ -47,10 +47,10 @@ index 0000000..4d1ed05
 +
 +require dirname(__DIR__).'/vendor/symfony/phpunit-bridge/bin/simple-phpunit.php';
 diff --git a/composer.json b/composer.json
-index 089ba47..9dd6038 100644
+index 2216b5c..6bd7106 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -78,7 +78,10 @@
+@@ -83,7 +83,10 @@
          }
      },
      "require-dev": {
@@ -62,15 +62,15 @@ index 089ba47..9dd6038 100644
          "symfony/web-profiler-bundle": "4.3.*"
      }
 diff --git a/composer.lock b/composer.lock
-index 950bcd9..94ba3a2 100644
+index 3f6c817..07111f0 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "863a9f31a6ac146a6d48801fb0540465",
-+    "content-hash": "75a4fac5500c33b46bab5002ed3e304c",
+-    "content-hash": "13a275264051a1681ce65c98dc935e81",
++    "content-hash": "106e1d34e25d3d5f59cf82647087f82f",
      "packages": [
          {
              "name": "api-platform/core",

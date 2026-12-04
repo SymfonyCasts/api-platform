@@ -69,7 +69,7 @@ index 0000000..0648e87
 +
 +console.log('Hello Webpack Encore! Edit me in assets/js/app.js');
 diff --git a/composer.json b/composer.json
-index 129d520..d88f182 100644
+index 651df55..542cc95 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -13,6 +13,7 @@
@@ -81,15 +81,15 @@ index 129d520..d88f182 100644
      },
      "config": {
 diff --git a/composer.lock b/composer.lock
-index f9658d2..cfe3243 100644
+index a9a2e77..016d7a8 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "c41b5fd377406a5df57005edafb57504",
-+    "content-hash": "a254384648747e8bdf1b285b6327a7c1",
+-    "content-hash": "190c0fa899f23fd7287d4681798d8d6f",
++    "content-hash": "d9bfa2e14e4e21002bc1226476514a05",
      "packages": [
          {
              "name": "api-platform/api-pack",

@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 55ef2b7..284450e 100644
+index c0bd077..c34d62a 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -9,6 +9,7 @@
@@ -11,15 +11,15 @@ index 55ef2b7..284450e 100644
          "nelmio/cors-bundle": "^1.5",
          "phpdocumentor/reflection-docblock": "^3.0 || ^4.0",
 diff --git a/composer.lock b/composer.lock
-index 712181c..ee51fc1 100644
+index 23c4c72..566ea6f 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "29844edd683b6c191c98edad0f78c677",
-+    "content-hash": "662a7f96dadb5c486ccd9b1730c87fb3",
+-    "content-hash": "59105aaa21c71113f0b9ed904897618f",
++    "content-hash": "27fdefa0bff3a85e111d8d6da15cbde9",
      "packages": [
          {
              "name": "api-platform/core",

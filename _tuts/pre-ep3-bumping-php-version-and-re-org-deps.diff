@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index e7e5ac4..b1ff9de 100644
+index 3796178..9e7aca0 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -2,7 +2,7 @@
@@ -35,7 +35,7 @@ index e7e5ac4..b1ff9de 100644
          },
          "allow-plugins": {
              "symfony/flex": true
-@@ -50,14 +59,6 @@
+@@ -55,14 +64,6 @@
              "App\\Tests\\": "tests/"
          }
      },
@@ -50,7 +50,7 @@ index e7e5ac4..b1ff9de 100644
      "scripts": {
          "auto-scripts": {
              "cache:clear": "symfony-cmd",
-@@ -70,22 +71,10 @@
+@@ -75,22 +76,10 @@
              "@auto-scripts"
          ]
      },
@@ -74,15 +74,15 @@ index e7e5ac4..b1ff9de 100644
      }
  }
 diff --git a/composer.lock b/composer.lock
-index 1cb393b..ea770a1 100644
+index 006e73d..5a4e426 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "532400e8997a233f193db68d32b016bb",
-+    "content-hash": "714d36ea5b50052e993c7c31a659ceaa",
+-    "content-hash": "e3aee51aaf7a626c77e2e1490f6fbfd4",
++    "content-hash": "aa59b73ad7f5e9441c084030bf7d258d",
      "packages": [
          {
              "name": "api-platform/core",
